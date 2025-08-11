@@ -1,0 +1,21 @@
+{
+  "name": "task-api-challenge",
+  "version": "1.0.0",
+  "description": "Task Management API Challenge using Hono.js",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test.js",
+    "test:watch": "node --test --watch test.js"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "@hono/node-server": "^1.0.0",
+    "uuid": "^9.0.0"
+  },
+  "keywords": ["api", "challenge", "hono", "interview"],
+  "author": "",
+  "license": "ISC"
+}
